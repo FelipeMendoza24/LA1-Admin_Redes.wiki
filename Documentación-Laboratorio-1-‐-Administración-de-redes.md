@@ -98,3 +98,6 @@ Para el correcto funcionamiento de la red empresarial, es fundamental configurar
 Determinar el esquema de direccionamiento IPv4 para cada intranet, Definir adecuadamente las VLANs en los switches a los que correspondan, Configuración de servicios de red es decir prever si se requiere asignación dinámica o estática de direcciones IP, Configuración de ACLs, Configuración de protocolos de enrutamiento y la Verificación de la topología.
 
 # Conclusiones, recomendaciones y referencias:
+
+#Referencias
+All About Computers. (2022, 26 febrero). Vlan Configuration step by step in Cisco Packet Tracer [Vídeo]. YouTube. https://www.youtube.com/watch?v=kCf5sFnTB6U GD Networking Newbie. (2023, 30 abril). Extended ACL to block http traffic [Vídeo]. YouTube. https://www.youtube.com/watch?v=mKEcrss5K4w Jorge Armijo. (2020, 11 abril). Configuracion de Inter-VLAN Routing (Multilayer Switch) - parte 2 [Vídeo]. YouTube. https://www.youtube.com/watch?v=VOX3gNV0Q58 Tech Acad. (2018, 21 junio). Router on a Stick Inter-VLAN Routing | CISCO Certification [Vídeo]. YouTube. https://www.youtube.com/watch?v=qwJlypSanLc
