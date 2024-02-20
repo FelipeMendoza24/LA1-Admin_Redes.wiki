@@ -1,12 +1,12 @@
 # Síntesis de la metodología seguida para el montaje, configuración y verificación del funcionamiento de la topología en Cisco Packet Tracer:
+Lo primero que se realizó fue crear las VLAN dentro de los switch's, luego la división de las redes con máscaras de subred variables
+# Resultados de configuración y verificación de funcionamiento de  la topología:
 
-# Resultados de configuración y verificación de  funcionamiento  de  la  topología:
-
-# Respuestas  a  las  preguntas  formuladas  en  la  sección  de procedimiento:
+# Respuestas a las preguntas formuladas en la sección de procedimiento:
 ## Diseño estructurado Intranet BOG:
-### 1. ¿Cuantas subredes se necesitan?
+### 1. ¿Cuántas subredes se necesitan?
 Se necesitarán 5
-### 2. ¿Cuantos hosts requiere cada subred?
+### 2. ¿Cuántos hosts requiere cada subred?
 Se asumen 14 hosts, para tener espacio de crecimiento. Según el problema hay entre 1 y 2 dispositivos.
 ### 3. ¿Qué dispositivos hacen parte de cada subred?
 Para aa está el PC1 y PC3. Para bb esta PC2 y PC4. Para cc esta Server y Printer. Para dd esta VOIP. Para ee esta Native.
