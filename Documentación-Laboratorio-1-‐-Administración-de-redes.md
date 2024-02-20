@@ -72,6 +72,28 @@ A través de DHCP, pero definiendo en los switch's las VLAN
 ## Para el correcto funcionamiento:
 Para el correcto funcionamiento de la red empresarial, es fundamental configurar adecuadamente los servicios de red requeridos. Estos servicios pueden incluir asignación de direcciones IP, traducción de direcciones de red (NAT), filtrado de tráfico (mediante ACLs), configuración de protocolos de enrutamiento, servicios de resolución de nombres (DNS), entre otros.
 
+###Asignación de direcciones IP:
+* Utiliza el esquema de direccionamiento IPv4 desarrollado previamente para asignar direcciones IP a cada dispositivo de red.
+* Configura las direcciones IP estáticas en los dispositivos que las requieran y utiliza DHCP para la asignación dinámica en aquellos casos necesarios.
+
+###Traducción de direcciones de red (NAT):
+* Configurar NAT para permitir que los dispositivos internos accedan a recursos externos utilizando una dirección IP pública.
+* Se puede configurar NAT estática para mapear direcciones internas a direcciones externas de manera fija, o NAT dinámico para asignar direcciones externas de manera dinámica según sea necesario.
+
+###Filtrado de tráfico (ACLs):
+* Definir Access Control Lists (ACLs) para controlar el flujo de tráfico en la red.
+* Configurar ACLs para permitir o denegar el acceso a ciertos servicios o recursos de red según las políticas de seguridad establecidas.
+* Ubicar los ACLs en los dispositivos de red adecuados para aplicar las políticas de filtrado en el lugar apropiado.
+
+###Protocolos de enrutamiento:
+* Configurar protocolos de enrutamiento como OSPF o EIGRP para facilitar la comunicación entre redes y la convergencia rápida en caso de cambios en la topología.
+* Determinar las interfaces de red en las que se deben configurar los protocolos de enrutamiento y realiza la configuración correspondiente.
+
+###Servicios de resolución de nombres (DNS):
+* Configurar un servidor DNS para resolver nombres de dominio en direcciones IP y viceversa.
+* Asignar las direcciones IP de los servidores DNS en los dispositivos de red que necesiten acceso a este servicio.
+* Configurar registros DNS apropiados para los recursos de red, como servidores web o servidores de correo electrónico, para que puedan ser accedidos mediante nombres de dominio.
+
 # Retos presentados durante el desarrollo de la práctica:
 Determinar el esquema de direccionamiento IPv4 para cada intranet, Definir adecuadamente las VLANs en los switches a los que correspondan, Configuración de servicios de red es decir prever si se requiere asignación dinámica o estática de direcciones IP, Configuración de ACLs, Configuración de protocolos de enrutamiento y la Verificación de la topología.
 
