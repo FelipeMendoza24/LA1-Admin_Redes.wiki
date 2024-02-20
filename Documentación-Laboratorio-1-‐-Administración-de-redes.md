@@ -98,6 +98,8 @@ Para el correcto funcionamiento de la red empresarial, es fundamental configurar
 Determinar el esquema de direccionamiento IPv4 para cada intranet, Definir adecuadamente las VLANs en los switches a los que correspondan, Configuración de servicios de red es decir prever si se requiere asignación dinámica o estática de direcciones IP, Configuración de ACLs, Configuración de protocolos de enrutamiento y la Verificación de la topología.
 
 # Conclusiones, recomendaciones y referencias:
+Para concluir denotamos la Importancia del diseño estructurado y La necesidad de una buena metodología posteriormente utilizada para el diseño estructurado de la red, incluyendo la segmentación en subredes, asignación de direcciones IP y configuración de dispositivos es fundamental para garantizar un funcionamiento eficiente y seguro de la red empresarial, ademas de la correcta configuración de servicios como asignación de direcciones IP, traducción de direcciones de red (NAT) y configuración de protocolos de enrutamiento, asegura la conectividad y la seguridad de la red.
+Hubo un atasco en nuestra Resolución de problemas Durante el desarrollo de la práctica, ya que se enfrentaron diversos retos por lo que no se concreto al 100%, pero de todos modos la resolución efectiva de estos problemas contribuye al desarrollo de habilidades técnicas y de resolución de problemas en entornos de redes que nos seran utiles en un futuro.
 
 # Referencias
 * All About Computers. (2022, 26 febrero). Vlan Configuration step by step in Cisco Packet Tracer [Vídeo]. YouTube. https://www.youtube.com/watch?v=kCf5sFnTB6U GD Networking Newbie. (2023, 30 abril). 
