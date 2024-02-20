@@ -38,10 +38,10 @@ Para aa está el PC1 y PC3. Para bb esta PC2 y PC4. Para cc esta Server y Printe
 Toda la intranet BOG utiliza direcciones privadas.
 
 ### 5. ¿En dónde se deben conservar las direcciones?
-En los switch's.
+En los routers
 
 ### 6. ¿Como se asignará las direcciones de los dispositivos?
-A través de DHCP, pero definiendo en los switch's las VLAN
+Son definidas manualmente
 
 ![Screenshot 2024-02-17 at 12 01 40 PM](https://github.com/FelipeMendoza24/LA1-Admin_Redes/assets/78186138/a3be4ebc-7250-4b53-aa57-72eba4809b55)
 
@@ -60,13 +60,28 @@ Para ff está el PC5 y PC8. Para gg esta PC6 y PC7. Para hh esta Server y Printe
 Toda la intranet MAD utiliza direcciones privadas.
 
 ### 5. ¿En dónde se deben conservar las direcciones?
-En los switch's.
+En los routers
 
 ### 6. ¿Como se asignará las direcciones de los dispositivos?
-A través de DHCP, pero definiendo en los switch's las VLAN
+Se definieron manualmente
 
 ![Screenshot 2024-02-17 at 12 03 07 PM](https://github.com/FelipeMendoza24/LA1-Admin_Redes/assets/78186138/8e893290-bff5-463b-8592-429c9be3cc15)
 
+##¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
+
+Se definio manualmente el esquema de direccionamiento desarrollado, se definieron en los PC, en los switches, y en los routers
+
+## Access Lists. ¿Dónde se deben ubicar los ACLs?
+
+Las ACLs se ubican en el router mas cercano de donde salen los paquetes.
+
+## Enlace “Trunks”, IEEE 802.1q. ¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)y/o rutas estáticas?
+
+EIGRP porque son mas simples y son 'non-hierarchical network', ademas se necesita de podo conocimiento del administrador.
+
+## Valide la conectividad entre los nodos terminalesde cada Intranet(punto 3), y los ACLsconfigurados en ambas  Intranet  para  permitir  y  denegar el  acceso  al  contenido  de  la  página  web  alojada en  el  servidor Web del DMZ.
+
+En el video realizado para el profesor, se valida esta conectividad.
 
 # Puntos solicitados en la sección de Resultados y Análisis:
 ## Para el correcto funcionamiento:
