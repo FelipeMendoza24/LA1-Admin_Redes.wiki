@@ -69,6 +69,8 @@ A través de DHCP, pero definiendo en los switch's las VLAN
 
 
 # Puntos solicitados en la sección de Resultados y Análisis:
+## Para el correcto funcionamiento:
+Para el correcto funcionamiento de la red empresarial, es fundamental configurar adecuadamente los servicios de red requeridos. Estos servicios pueden incluir asignación de direcciones IP, traducción de direcciones de red (NAT), filtrado de tráfico (mediante ACLs), configuración de protocolos de enrutamiento, servicios de resolución de nombres (DNS), entre otros.
 
 # Retos presentados durante el desarrollo de la práctica:
 Determinar el esquema de direccionamiento IPv4 para cada intranet, Definir adecuadamente las VLANs en los switches a los que correspondan, Configuración de servicios de red es decir prever si se requiere asignación dinámica o estática de direcciones IP, Configuración de ACLs, Configuración de protocolos de enrutamiento y la Verificación de la topología.
