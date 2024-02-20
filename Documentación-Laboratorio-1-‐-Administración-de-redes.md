@@ -2,6 +2,19 @@
 ## 1. Desarrollo del esquema de direccionamiento IPv4:
 * Utilizar la guía de diseño estructurado propuesta en clase, adaptada a los requerimientos de red específicos.
 * Asignar direcciones IPv4 a cada dispositivo de red según el esquema definido, utilizando el valor X correspondiente al número del equipo de trabajo asignado.
+## 2. Montaje de la topología de red en Cisco Packet Tracer:
+* Utilizar los modelos de dispositivos requeridos, como el router 2811, switch 2960 y Multilayer Switch (MLSW) 3650.
+* Realizar la configuración básica de los routers y switches, incluyendo la configuración del MLSW en la intranet Madrid según lo requerido. 
+## 3. Configuración de servicios de red requeridos:
+* Evaluar si se necesita asignación dinámica o estática de direcciones IP.
+* Configurar la traducción de direcciones (NAT) de manera dinámica y/o estática según los requisitos.
+* Configurar los servicios en los terminales correspondientes según los requerimientos de la red. 
+## 4. Configuración de filtros de paquetes (ACLs):
+* Configurar Access Control Lists (ACLs) para cumplir con los requerimientos de filtrado de tráfico, como restringir o permitir el acceso a servicios específicos.
+* Ubicar los ACLs en los dispositivos de red adecuados para controlar el flujo de tráfico según las políticas de seguridad establecidas.
+## 5. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
+* Configurar enlaces "Trunk" utilizando IEEE 802.1q para permitir la comunicación entre VLANs.
+* Configurar protocolos de enrutamiento como OSPF o EIGRP en las interfaces de red pertinentes para facilitar la conectividad y el intercambio de información entre dispositivos.
 # Resultados de configuración y verificación de funcionamiento de  la topología:
 
 # Respuestas a las preguntas formuladas en la sección de procedimiento:
