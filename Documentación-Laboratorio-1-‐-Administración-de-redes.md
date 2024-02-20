@@ -1,50 +1,67 @@
 # Síntesis de la metodología seguida para el montaje, configuración y verificación del funcionamiento de la topología en Cisco Packet Tracer:
+
 ## 1. Desarrollo del esquema de direccionamiento IPv4:
 * Utilizar la guía de diseño estructurado propuesta en clase, adaptada a los requerimientos de red específicos.
 * Asignar direcciones IPv4 a cada dispositivo de red según el esquema definido, utilizando el valor X correspondiente al número del equipo de trabajo asignado.
+
 ## 2. Montaje de la topología de red en Cisco Packet Tracer:
 * Utilizar los modelos de dispositivos requeridos, como el router 2811, switch 2960 y Multilayer Switch (MLSW) 3650.
-* Realizar la configuración básica de los routers y switches, incluyendo la configuración del MLSW en la intranet Madrid según lo requerido. 
+* Realizar la configuración básica de los routers y switches, incluyendo la configuración del MLSW en la intranet Madrid según lo requerido.
+ 
 ## 3. Configuración de servicios de red requeridos:
 * Evaluar si se necesita asignación dinámica o estática de direcciones IP.
 * Configurar la traducción de direcciones (NAT) de manera dinámica y/o estática según los requisitos.
 * Configurar los servicios en los terminales correspondientes según los requerimientos de la red. 
+
 ## 4. Configuración de filtros de paquetes (ACLs):
 * Configurar Access Control Lists (ACLs) para cumplir con los requerimientos de filtrado de tráfico, como restringir o permitir el acceso a servicios específicos.
 * Ubicar los ACLs en los dispositivos de red adecuados para controlar el flujo de tráfico según las políticas de seguridad establecidas.
+
 ## 5. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
 * Configurar enlaces "Trunk" utilizando IEEE 802.1q para permitir la comunicación entre VLANs.
 * Configurar protocolos de enrutamiento como OSPF o EIGRP en las interfaces de red pertinentes para facilitar la conectividad y el intercambio de información entre dispositivos.
 # Resultados de configuración y verificación de funcionamiento de  la topología:
 
 # Respuestas a las preguntas formuladas en la sección de procedimiento:
+
 ## Diseño estructurado Intranet BOG:
 ### 1. ¿Cuántas subredes se necesitan?
 Se necesitarán 5
+
 ### 2. ¿Cuántos hosts requiere cada subred?
 Se asumen 14 hosts, para tener espacio de crecimiento. Según el problema hay entre 1 y 2 dispositivos.
+
 ### 3. ¿Qué dispositivos hacen parte de cada subred?
 Para aa está el PC1 y PC3. Para bb esta PC2 y PC4. Para cc esta Server y Printer. Para dd esta VOIP. Para ee esta Native.
+
 ### 4. ¿Qué partes de la red utilizan direcciones privadas y cuáles publicas?
 Toda la intranet BOG utiliza direcciones privadas.
+
 ### 5. ¿En dónde se deben conservar las direcciones?
 En los switch's.
+
 ### 6. ¿Como se asignará las direcciones de los dispositivos?
 A través de DHCP, pero definiendo en los switch's las VLAN
 
 ![Screenshot 2024-02-17 at 12 01 40 PM](https://github.com/FelipeMendoza24/LA1-Admin_Redes/assets/78186138/a3be4ebc-7250-4b53-aa57-72eba4809b55)
 
 ## Diseño estructurado Intranet MAD:
+
 ### 1. ¿Cuántas subredes de necesitan?
 Se necesitarán 5
+
 ### 2. ¿Cuántos hosts requiere cada subred?
 Se asumen 14 hosts, para tener espacio de crecimiento. Segun el problema hasy entre 1 y 2 dispositivos.
+
 ### 3. ¿Qué dispositivos hacen parte de cada subred?
 Para ff está el PC5 y PC8. Para gg esta PC6 y PC7. Para hh esta Server y Printer. Para ii esta VOIP. Para jj esta Native.
+
 ### 4. ¿Qué partes de la red utilizan direcciones privadas y cuáles publicas?
 Toda la intranet MAD utiliza direcciones privadas.
+
 ### 5. ¿En dónde se deben conservar las direcciones?
 En los switch's.
+
 ### 6. ¿Como se asignará las direcciones de los dispositivos?
 A través de DHCP, pero definiendo en los switch's las VLAN
 
@@ -53,6 +70,7 @@ A través de DHCP, pero definiendo en los switch's las VLAN
 
 # Puntos solicitados en la sección de Resultados y Análisis:
 
-# Retos presentados durante el desarrollo de la práctica
+# Retos presentados durante el desarrollo de la práctica:
+Determinar el esquema de direccionamiento IPv4 para cada intranet, Definir adecuadamente las VLANs en los switches a los que correspondan, Configuración de servicios de red es decir prever si se requiere asignación dinámica o estática de direcciones IP, Configuración de ACLs, Configuración de protocolos de enrutamiento y la Verificación de la topología.
 
 # Conclusiones, recomendaciones y referencias:
