@@ -1,5 +1,5 @@
 # Síntesis de la metodología seguida para el montaje, configuración y verificación del funcionamiento de la topología en Cisco Packet Tracer:
-1. ## Desarrollo del esquema de direccionamiento IPv4:
+## 1. Desarrollo del esquema de direccionamiento IPv4:
 * Utilizar la guía de diseño estructurado propuesta en clase, adaptada a los requerimientos de red específicos.
 * Asignar direcciones IPv4 a cada dispositivo de red según el esquema definido, utilizando el valor X correspondiente al número del equipo de trabajo asignado.
 # Resultados de configuración y verificación de funcionamiento de  la topología:
